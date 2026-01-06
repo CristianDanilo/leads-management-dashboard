@@ -4,13 +4,18 @@ interface Lead{
     id:number;
     name:string;
     email:string;
+    phone:number;
 }
-interface LeadState{
-    selectedLead: Lead | null;
-    setSelectedLead: (lead: Lead | null) => void;
+interface LeadState {
+  selectedLeadId: number | null;
+  searchQuery: string;
+  setSelectedLeadId: (id: number | null) => void;
+  setSearchQuery: (query: string) => void;
 }
 
 export const useLeadStore = create<LeadState>((set) => ({
-  selectedLead: null,
-  setSelectedLead: (lead) => set({ selectedLead: lead }),
+  selectedLeadId: null,
+  searchQuery: '',
+  setSelectedLeadId: (id) => set({ selectedLeadId: id }),
+  setSearchQuery: (query) => set({ searchQuery: query }),
 }));
