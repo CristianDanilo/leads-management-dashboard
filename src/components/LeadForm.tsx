@@ -78,6 +78,16 @@ export default function LeadForm() {
           size='small'
           fullWidth={false}
         />
+        
+        <TextField
+        label='Telefono'
+        {...register('phone')}
+        error={!!errors.phone}
+        helperText={errors.phone?.message}
+        size='small'
+        fullWidth={false}
+        >
+        </TextField>
 
         <Button type='submit' variant='contained' color='primary' sx={{ height: '40px', minWidth: '120px' }}>
           Agregar

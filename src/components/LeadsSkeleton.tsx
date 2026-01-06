@@ -19,11 +19,17 @@ export default function LeadsSkeleton(){
               <TableCell>
                 <Skeleton variant='text'></Skeleton>
               </TableCell>
+              <TableCell>
+                <Skeleton variant='text'></Skeleton>
+              </TableCell>
             </TableRow>
           </TableHead>
           <TableBody>
             {rows.map((row) => (
               <TableRow key={row}>
+                <TableCell>
+                  <Skeleton variant='rectangular' height={20}></Skeleton>
+                </TableCell>
                 <TableCell>
                   <Skeleton variant='rectangular' height={20}></Skeleton>
                 </TableCell>

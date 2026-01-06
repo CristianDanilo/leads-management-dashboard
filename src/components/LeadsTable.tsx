@@ -25,6 +25,7 @@ export default function LeadsTable(){
             <TableCell><strong>Nombre</strong></TableCell>
             <TableCell><strong>Email</strong></TableCell>
             <TableCell><strong>Empresa</strong></TableCell>
+            <TableCell><strong>Telefono</strong></TableCell>
             </TableRow>
         </TableHead>
         <TableBody>
@@ -37,6 +38,7 @@ export default function LeadsTable(){
              <TableCell>{lead.name}</TableCell>
              <TableCell>{lead.email}</TableCell>
              <TableCell>{lead.company.name}</TableCell>
+             <TableCell>{lead.phone}</TableCell>
             </TableRow>
             ))}
         </TableBody>
